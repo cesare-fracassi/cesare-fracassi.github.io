@@ -11,8 +11,11 @@ main:
   - title: "Research"
     url: /publications/
 
+  - title: "Data"
+    url: /data/
+
   - title: "Teaching"
-    url: /teaching/    
+    url: /teaching/
 
   - title: "Talks"
     url: /talks/    
